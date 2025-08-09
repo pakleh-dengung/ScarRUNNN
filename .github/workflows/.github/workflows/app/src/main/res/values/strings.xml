@@ -1,0 +1,10 @@
+<resources>
+  <string name="app_name">ScarRun</string>
+  <string name="start_run">Start Run</string>
+  <string name="stop_run">Stop Run</string>
+  <string name="status_stopped">Ready</string>
+  <string name="status_running">Tracking…</string>
+  <string name="achievements">Achievements</string>
+  <string name="km">%1$.2f km</string>
+  <string name="pace">%1$.0f:%2$.0f /km</string>
+</resources>
